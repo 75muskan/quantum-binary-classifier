@@ -68,4 +68,4 @@ Classical linear classifiers struggle to separate non-linear patterns without co
 ### 👩‍💻 Author
 **Muskan Verma**  
 B.Tech AI & ML Student | Aspiring Quantum Machine Learning Researcher  
-[GitHub Profile](https://github.com)
+[GitHub Profile](https://github.com/75muskan)
